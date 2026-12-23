@@ -1,61 +1,53 @@
-# 🚀 Run and deploy your FIT_AI app
+# FIT_AI — Your Virtual Fitness AI Trainer
 
-This contains everything you need to run your app locally and access it online.
+An AI-powered fitness web app that generates personalised workout plans and diet recommendations, tracks progress, and gives AI-based fitness insights.
 
-### 🌐 View your live app:
+**Live app:** https://fit-ai-beta.vercel.app
 
-👉 https://fit-ai-beta.vercel.app
+## Features
 
----
+- 🏋️ **Personalised workout plans** generated for the user's goals and level
+- 🥗 **Smart diet recommendations** matched to the training plan
+- 📊 **Progress tracking** with charts
+- 🤖 **AI-based fitness insights** powered by Google Gemini
+- 🔐 User authentication and data storage with Firebase
 
-## 🖥️ Run Locally
+## Tech stack
 
-### Prerequisites:
+| Layer | Technology |
+|---|---|
+| Frontend | React 19, TypeScript, Vite |
+| AI | Google Gemini API (`@google/genai`) |
+| Backend / Auth / DB | Firebase (Auth + Firestore) |
+| UI / Charts | Framer Motion, Lucide icons, Recharts |
+| Routing | React Router |
+| Deployment | Vercel (CI/CD from GitHub) |
 
-* Node.js
+## Run locally
 
-### Steps:
+**Prerequisites:** Node.js
 
-1. Install dependencies:
-
-```
+```bash
+git clone https://github.com/ameyshinde04/FIT_AI.git
+cd FIT_AI
 npm install
 ```
 
-2. Set the `GEMINI_API_KEY` in `.env.local` to your Gemini API key
+Create a `.env.local` file with your own keys (never commit real keys):
 
-3. Run the app:
-
+```env
+GEMINI_API_KEY=your_gemini_api_key
 ```
+
+Then start the dev server:
+
+```bash
 npm run dev
 ```
 
----
+Other scripts: `npm run build` (production build), `npm run preview`, `npm run lint` (TypeScript check).
 
-## 🏋️‍♂️ FIT_AI
+## Author
 
-### Your Virtual Fitness AI Trainer
-
-An AI-powered fitness assistant that provides:
-
-* 🏋️ Personalized workout plans
-* 🥗 Smart diet recommendations
-* 📊 Progress tracking
-* 🤖 AI-based fitness insights
-
----
-
-## ⚙️ Tech Stack
-
-* React + TypeScript
-* Firebase
-* Gemini API
-* Vercel
-
----
-
-## 🚀 Deployment
-
-This project is deployed using Vercel with automatic CI/CD from GitHub.
-
----
+**Amey Shinde** — AI / Data Analyst fresher, Pune
+GitHub: [@ameyshinde04](https://github.com/ameyshinde04)
